@@ -6,7 +6,7 @@
       "pass": 20,
       "fail": 2,
       "skip": 0,
-      "measured_at": "2026-12-15T16:45:30.968Z"
+      "measured_at": "2026-12-16T08:01:26.150Z"
     },
     {
       "label": "api.code402.dev",
@@ -14,7 +14,7 @@
       "pass": 20,
       "fail": 2,
       "skip": 0,
-      "measured_at": "2026-12-15T16:45:30.968Z"
+      "measured_at": "2026-12-16T08:01:26.150Z"
     }
   ]
 }
